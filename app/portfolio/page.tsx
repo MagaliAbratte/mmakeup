@@ -20,6 +20,9 @@ export const metadata: Metadata = {
 };
 
 const portfolioImages = [
+  { src: "/assets/beluu.jpeg", alt: "Maquillaje profesional de Belu por Mmakeup" },
+  { src: "/assets/luch.jpeg", alt: "Maquillaje profesional de Luchi por Mmakeup" },
+  { src: "/assets/gime.jpeg", alt: "Maquillaje profesional de Gime por Mmakeup" },
   { src: "/assets/work1.jpeg", alt: "Trabajo de maquillaje profesional Mmakeup 1" },
   { src: "/assets/work2.jpeg", alt: "Trabajo de maquillaje profesional Mmakeup 2" },
   { src: "/assets/work3.jpeg", alt: "Trabajo de maquillaje profesional Mmakeup 3" },

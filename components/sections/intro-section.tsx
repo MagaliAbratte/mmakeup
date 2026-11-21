@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown } from "lucide-react";
 
 import editorialImage from "@/app/assets/grafica2.jpeg";
 import { Button } from "@/components/ui/button";
@@ -14,7 +13,7 @@ export function IntroSection() {
             Maquillaje profesional en Córdoba, pensado para vos, tu estilo y cada ocasión
           </h1>
           <Button asChild className="mt-6 h-auto min-h-[44px] max-w-full whitespace-normal rounded-full px-6">
-            <a href="#servicios">Conocé los servicios<ArrowDown className="ml-2 size-4 shrink-0" aria-hidden="true" /></a>
+            <Link href="/portfolio">Portfolio</Link>
           </Button>
           <nav aria-label="Accesos rápidos" className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm text-muted-foreground">
             <Link href="/reservas" className="inline-flex min-h-[44px] items-center hover:text-primary">Reservas y condiciones</Link>

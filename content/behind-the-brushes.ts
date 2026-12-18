@@ -5,7 +5,7 @@ export const behindTheBrushesContent = {
   previewLabel: "Conoceme un poquito más",
   imageAlt: "Magui, maquilladora y creadora de M Makeup",
   introduction: [
-    "¡Hola! Soy Magalí, pero podés decirme Magui. Tengo 30 años, soy cordobesa y una combinación de Aries y Escorpio. Bastante intensidad junta, pero por suerte la canalizo en mi obsesión por los detalles.",
+    "¡Hola! Soy Magalí, pero podés decirme Magui. Tengo 30 años y soy cordobesa.",
     "Mi pasión por el maquillaje empezó de chica. En la adolescencia, YouTube fue mi primera escuela: pasaba horas mirando tutoriales, probando productos y experimentando.",
     "Después estudié Maquillaje Social y Profesional en Arias Bazán, y desde entonces no dejé de aprender. Sigo formándome por mi cuenta y capacitándome con profesionales y academias que admiro. ¡Siempre hay algo nuevo por descubrir (y alguna brocha más que comprar)!",
   ],

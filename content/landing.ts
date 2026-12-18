@@ -1,11 +1,13 @@
 export type Service = {
   title: string;
+  cta: string;
+  whatsappMessage: string;
   description: string;
   duration: string;
   studioPrice?: string;
   homePrice?: string;
   note?: string;
-  details?: {
+  details: {
     intro?: string;
     itemsLabel?: string;
     items?: string[];
@@ -47,6 +49,8 @@ export const landingPageData: LandingPageData = {
   services: [
     {
       title: "Maquillaje Social",
+      cta: "Consultar por mi evento",
+      whatsappMessage: "¡Hola! Tengo un evento y me gustaría saber si tenés disponibilidad para maquillaje social.",
       description: "Un maquillaje pensado para que te veas increíble y te sientas cómoda durante todo el evento",
       duration: "1 hs",
       studioPrice: "$80.000",
@@ -67,6 +71,8 @@ export const landingPageData: LandingPageData = {
     },
     {
       title: "Maquillaje Social Premium",
+      cta: "Consultar por el servicio premium",
+      whatsappMessage: "¡Hola! Me interesa el maquillaje social premium. ¿Tenés disponibilidad para mi fecha? También me gustaría saber cómo coordinar la prueba previa.",
       description: "Una experiencia más completa, incluye todo lo del maquillaje social y más",
       duration: "1 hs 30 m",
       studioPrice: "$120.000",
@@ -106,6 +112,8 @@ export const landingPageData: LandingPageData = {
     // },
     {
       title: "Prueba de Maquillaje",
+      cta: "Coordinar una prueba",
+      whatsappMessage: "¡Hola! Me gustaría hacer una prueba de maquillaje antes de mi evento. ¿Qué turnos tenés disponibles en el estudio?",
       description: "Una instancia pensada para probar, definir y ajustar tu maquillaje antes de una fecha especial.",
       duration: "1 hs",
       studioPrice: "$60.000",
@@ -121,6 +129,8 @@ export const landingPageData: LandingPageData = {
     },
     {
       title: "Clases de automaquillaje",
+      cta: "Consultar por las clases",
+      whatsappMessage: "¡Hola! Me gustaría tomar una clase de automaquillaje. ¿Me contás qué fechas tenés y cómo son las clases individuales y grupales?",
       description: "Aprendé a maquillarte con los productos que ya tenés y a sacarles el máximo provecho",
       duration: "+2 hs",
       studioPrice: "$80.000",
@@ -148,8 +158,13 @@ export const landingPageData: LandingPageData = {
     },
     {
       title: "Producciones de moda",
+      cta: "Pedir un presupuesto",
+      whatsappMessage: "¡Hola! Estoy organizando una producción de moda. ¿Qué datos necesitás para presupuestar el maquillaje?",
       description: "Maquillaje para campañas, editoriales, contenido de marca y sesiones.",
-      duration: "A convenir segun modalidad"
+      duration: "A convenir según modalidad",
+      details: {
+        intro: "Para armar el presupuesto, contame qué tipo de producción estás preparando, la fecha, el lugar y cuántas personas se van a maquillar."
+      }
     }
   ],
   booking: {

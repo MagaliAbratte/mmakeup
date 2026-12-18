@@ -17,7 +17,7 @@ const businessData = {
   name: "M Makeup",
   description: "Maquillaje profesional para novias, eventos, clases de automaquillaje y producciones en Córdoba.",
   url: "https://mmakeup.vercel.app/",
-  image: "https://mmakeup.vercel.app/assets/portada1.jpeg",
+  image: "https://mmakeup.vercel.app/assets/work10.jpeg",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Córdoba",

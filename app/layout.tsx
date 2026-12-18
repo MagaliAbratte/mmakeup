@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     siteName: "M Makeup",
     title: "Maquillaje profesional en Córdoba | M Makeup",
     description: "Maquillaje para novias, eventos y clases de automaquillaje en Córdoba.",
-    images: [{ url: "/assets/portada1.jpeg", alt: "Maquillaje profesional de M Makeup" }]
+    images: [{ url: "/assets/work10.jpeg", alt: "Maquillaje profesional de M Makeup" }]
   },
   twitter: { card: "summary_large_image" }
 };
